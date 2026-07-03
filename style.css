@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: content-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    width: 100%;
+    background-color: #141414;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+.container {
+    text-align: center;
+    height: 38rem;
+    width: 25rem;
+    background-color: #1F1F1F;
+    border-radius: 0.8rem;
+}
+
+.container .profile {
+    padding: 1rem 0;
+}
+
+.profile img {
+    width: 6rem;
+    border-radius: 50%;
+    margin-bottom: 1.5rem;
+}
+
+.profile h1 {
+    font-size: 1.44rem;
+}
+
+.profile p {
+    padding-top: 1rem;
+    margin-bottom: 2rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #92AF27;
+}
+
+.profile .profile-desc {
+    font-size: 0.9rem;
+    color: #919191;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 2rem;
+}
+
+.social-links ul {
+    list-style: none;
+}
+
+.social-links ul li {
+    padding: 0.8rem 0;
+    margin-bottom: 1.2rem;
+    background-color: #333333;
+    border-radius: 1rem;
+    transition: 0.3s;
+}
+
+.social-links ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.8rem 6.3rem;
+    border-radius: 1rem;
+    outline: none;
+}
+
+.social-links ul li:hover {
+    background-color: #92AF27;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .container {
+        width: 22rem;
+        height: auto;
+        padding: 2rem 1.5rem;
+    }
+
+    .social-links ul li a {
+        padding: 0.8rem 6rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        width: 100%;
+        max-width: 22rem;
+        padding: 1.5rem 1rem;
+    }
+
+    .profile img {
+        width: 5rem;
+    }
+
+    .profile h1 {
+        font-size: 1.2rem;
+    }
+
+    .profile p {
+        font-size: 0.85rem;
+    }
+
+    .profile .profile-desc {
+        font-size: 0.85rem;
+    }
+
+    .social-links ul li a {
+        padding: 0.8rem 5rem;
+        font-size: 0.75rem;
+    }
+}
+
+@media (max-width: 320px) {
+    .profile img {
+        width: 4.5rem;
+    }
+
+    .profile h1 {
+        font-size: 1.1rem;
+    }
+
+    .social-links ul li a {
+        padding: 0.6rem 3.5rem;
+        font-size: 0.7rem;
+    }
+}
